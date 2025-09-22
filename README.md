@@ -45,3 +45,13 @@ npm start
 ```
 
 Frontend sẽ chạy tại `http://localhost:3000` và Backend chạy tại `http://localhost:5000`
+
+### Test Account
+
+1. Tài khảon đăng nhập thành công 
+Email: asadasdsadsa@adsdad.com Password: Abc123456
+
+2. Tài khoản đăng nhập thất bại do chưa xác thực mail
+Email: jfjfjddhd@adsdad.com Password: Abc1234@
+
+# Intern-test
